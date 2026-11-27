@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        @apply bg-[#9FC0BD]/20 text-[#17383A] antialiased;
+    }
+}
+
+@layer components {
+    .surface-card {
+        @apply rounded-2xl border border-[#0B3D42]/10 bg-white shadow-sm;
+    }
+
+    .btn-primary {
+        @apply inline-flex items-center justify-center gap-2 rounded-xl bg-[#0B3D42] px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#082F33] focus:outline-none focus:ring-2 focus:ring-[#0B3D42]/30 focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50;
+    }
+
+    .btn-secondary {
+        @apply inline-flex items-center justify-center gap-2 rounded-xl border border-[#0B3D42]/15 bg-white px-4 py-2.5 text-sm font-semibold text-[#0B3D42] transition hover:bg-[#9FC0BD]/15 focus:outline-none focus:ring-2 focus:ring-[#0B3D42]/20 focus:ring-offset-2;
+    }
+
+    .btn-danger {
+        @apply inline-flex items-center justify-center gap-2 rounded-xl border border-red-200 bg-white px-4 py-2.5 text-sm font-semibold text-red-700 transition hover:bg-red-50 focus:outline-none focus:ring-2 focus:ring-red-300 focus:ring-offset-2;
+    }
+
+    .form-control {
+        @apply block w-full rounded-xl border-[#0B3D42]/15 bg-white text-sm text-[#17383A] shadow-sm placeholder:text-gray-400 focus:border-[#0B3D42] focus:ring-[#0B3D42]/20;
+    }
+}
